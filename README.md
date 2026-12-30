@@ -132,12 +132,25 @@ KeHoachCuaToi/
 ├── gradle/
 │   ├── libs.versions.toml                  # Quản lý phiên bản thư viện tập trung
 │   └── wrapper/                            # Gradle Wrapper
-├── images/                                 # Ảnh chụp màn hình dùng trong nhật ký (bổ sung khi nộp)
-│   ├── 01-y-tuong-prompt.png
-│   ├── 02-aistudio-sinh-code.png
-│   ├── 03-push-github.png
-│   ├── 04-android-studio-build.png
-│   └── 05-app-chay-tren-dien-thoai.png
+├── images/                                 # Chỉ chứa 18 ảnh chụp màn hình dùng trong nhatky.md
+│   ├── 01-y-tuong-ban-dau.jpg              # Lên ý tưởng ban đầu & bản phác thảo
+│   ├── 02-thiet-ke-lich-bloc-am-lich.jpg   # Cập nhật thiết kế lịch bloc & lịch âm
+│   ├── 03-de-xuat-4-muc-chuc-nang.jpg      # Đề xuất chi tiết 4 mục chức năng
+│   ├── 04-chot-prompt-ai-studio.jpg        # Chốt prompt sinh code Android
+│   ├── 05-tong-hop-yeu-cau-va-huong-dan.jpg # Tổng hợp yêu cầu kỹ thuật
+│   ├── 06-prompt-viet-readme.jpg           # Prompt viết README.md
+│   ├── 07-aistudio-sinh-code-trang-chu.jpg # Giao diện Trang chủ sau khi sinh code
+│   ├── 08-aistudio-them-cong-viec.jpg      # Kiểm thử thêm công việc & giờ VN
+│   ├── 09-kiem-thu-thong-bao-nen.jpg       # Thông báo nhắc việc trên khay thông báo
+│   ├── 10-len-lich-che-do-toi.jpg          # Lên lịch chế độ tối (ngày 31/12/2026)
+│   ├── 11-thong-ke-che-do-toi.jpg          # Thống kê chế độ tối
+│   ├── 12-push-github.jpg                  # Đồng bộ dự án lên GitHub
+│   ├── 13-cai-dat-may-ao-sdk.jpg           # Cài đặt SDK & máy ảo Pixel 7
+│   ├── 14-trang-chu-mau-xanh-ngoc.jpg      # Trang chủ màu xanh ngọc trên máy ảo
+│   ├── 15-android-studio-build-thanh-cong.jpg # Android Studio build APK thành công
+│   ├── 16-trang-chu-thong-bao-mau-hong.jpg # Trang chủ màu hồng & thông báo nổi
+│   ├── 17-thong-ke-mau-hong.jpg            # Thống kê màu hồng (100%)
+│   └── 18-cai-dat-va-tac-gia.jpg           # Cài đặt, màu giao diện & tác giả
 ├── build.gradle.kts                        # Cấu hình Gradle gốc
 ├── settings.gradle.kts                     # Tên dự án & khai báo module :app
 ├── gradle.properties                       # Tham số Gradle
