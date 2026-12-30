@@ -1,0 +1,6 @@
+{
+  "name": "Kế Hoạch Của Tôi",
+  "description": "Ứng dụng quản lý công việc cá nhân offline tích hợp lịch bloc và lịch âm Việt Nam (thuật toán Hồ Ngọc Đức), thống kê tiến độ và nhắc việc thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

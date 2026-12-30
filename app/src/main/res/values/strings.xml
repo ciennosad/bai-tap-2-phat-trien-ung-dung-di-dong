@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Kế Hoạch Của Tôi</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_schedule">Lên lịch</string>
+    <string name="nav_stats">Thống kê</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <string name="action_add_task">Thêm công việc</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_confirm">Xác nhận</string>
+    <string name="action_today">Hôm nay</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_allow">Cho phép</string>
+
+    <string name="home_today_tasks">Công việc hôm nay</string>
+    <string name="home_no_tasks">Hôm nay chưa có công việc nào.\nHãy thêm việc để bắt đầu ngày mới thật hiệu quả!</string>
+    <string name="home_completed_format">%1$d/%2$d đã xong</string>
+
+    <string name="schedule_title">Lên lịch công việc</string>
+    <string name="schedule_tasks_for_day">Công việc ngày %1$s</string>
+    <string name="schedule_empty_day">Không có công việc trong ngày này</string>
+
+    <string name="task_form_add_title">Thêm công việc mới</string>
+    <string name="task_form_edit_title">Chỉnh sửa công việc</string>
+    <string name="task_field_title">Tên công việc *</string>
+    <string name="task_field_title_error">Vui lòng nhập tên công việc</string>
+    <string name="task_field_note">Ghi chú (không bắt buộc)</string>
+    <string name="task_field_date">Ngày thực hiện</string>
+    <string name="task_field_time">Giờ thực hiện</string>
+    <string name="task_field_priority">Mức ưu tiên</string>
+    <string name="task_field_category">Danh mục</string>
+
+    <string name="delete_task_title">Xóa công việc?</string>
+    <string name="delete_task_message">Bạn có chắc chắn muốn xóa công việc “%1$s” không? Thao tác này không thể hoàn tác.</string>
+
+    <string name="stats_title">Thống kê tiến độ</string>
+    <string name="stats_week">Tuần này</string>
+    <string name="stats_month">Tháng này</string>
+    <string name="stats_completed">Đã xong</string>
+    <string name="stats_pending">Chưa xong</string>
+    <string name="stats_overdue">Quá hạn</string>
+    <string name="stats_by_category">Tỷ lệ hoàn thành theo danh mục</string>
+    <string name="stats_overall">Tỷ lệ hoàn thành chung</string>
+    <string name="stats_empty_title">Chưa có dữ liệu thống kê</string>
+    <string name="stats_empty_subtitle">Hãy thêm công việc trong %1$s này để theo dõi tiến độ học tập, cá nhân và sức khỏe của bạn.</string>
+
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_section_notifications">Nhắc nhở &amp; Thông báo</string>
+    <string name="settings_section_appearance">Giao diện</string>
+    <string name="settings_section_data">Dữ liệu &amp; Hỗ trợ</string>
+    <string name="settings_section_author">Thông tin tác giả</string>
+    <string name="settings_enable_notifications">Bật thông báo nhắc việc</string>
+    <string name="settings_exact_alarm_title">Báo thức chính xác</string>
+    <string name="settings_exact_alarm_granted">Đã cấp quyền — nhắc đúng từng phút</string>
+    <string name="settings_exact_alarm_missing">Chưa cấp quyền — chạm để bật nhắc chính xác</string>
+    <string name="settings_remind_before">Nhắc trước giờ làm</string>
+    <string name="settings_daily_reminder">Giờ nhắc xem việc trong ngày</string>
+    <string name="settings_theme_color">Màu giao diện</string>
+    <string name="settings_dark_mode">Chế độ tối</string>
+    <string name="settings_show_lunar">Hiển thị lịch âm</string>
+    <string name="settings_clear_data">Xóa toàn bộ dữ liệu</string>
+    <string name="settings_clear_data_title">Xóa toàn bộ công việc?</string>
+    <string name="settings_clear_data_message">Tất cả công việc và lịch nhắc sẽ bị xóa vĩnh viễn khỏi thiết bị. Bạn có chắc muốn tiếp tục?</string>
+    <string name="settings_guide">Hướng dẫn sử dụng</string>
+    <string name="author_name">Dương Đình Kiền</string>
+    <string name="author_id">K235480106109</string>
+    <string name="author_class">K59KTP.K01</string>
+
+    <string name="notification_channel_tasks_name">Nhắc công việc</string>
+    <string name="notification_channel_tasks_desc">Thông báo trước giờ thực hiện công việc đã lên lịch</string>
+    <string name="notification_channel_daily_name">Tổng hợp đầu ngày</string>
+    <string name="notification_channel_daily_desc">Nhắc nhở xem danh sách công việc mỗi sáng</string>
+
+    <string name="guide_title">Hướng dẫn sử dụng</string>
+</resources>
