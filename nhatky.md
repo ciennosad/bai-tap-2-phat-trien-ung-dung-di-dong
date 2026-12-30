@@ -142,7 +142,9 @@ Sau khi clone/pull dự án về máy, mở **Android Studio** và chạy **SDK 
 
 ---
 
-## 4. Ảnh ứng dụng chạy trên máy ảo
+## 4. Ảnh ứng dụng chạy trên máy ảo và điện thoại thật
+
+### 4.1. Chạy trên máy ảo (Android Emulator)
 
 ### Hình 13: Màn Lên lịch ở chế độ tối
 Ứng dụng chạy ở **Chế độ tối** với màu chủ đề **Hồng (`#BE185D`)**. Lịch tháng 12/2026 bắt đầu từ Thứ Hai, hiển thị ngày âm nhỏ và dấu chấm ở các ngày có việc; khi chọn ngày `31/12/2026` hiển thị chính xác `Ngày 23 tháng Mười một năm Bính Ngọ • Ngày Kỷ Mão` và công việc `"Mai di xem ban phao hoa"` (`20:00`, `Cá nhân`, `Vừa`).
@@ -173,3 +175,41 @@ Sau khi đánh dấu hoàn thành công việc, màn **Thống kê** cập nhậ
 Ảnh chụp màn **Cài đặt** hiển thị đầy đủ các tùy chọn: nhắc trước `5p`, giờ nhắc sáng `07:00`, bảng 5 màu giao diện (đang chọn **Hồng `#BE185D`**), công tắc **Chế độ tối**, **Hiển thị lịch âm**, mục **Hướng dẫn sử dụng**, **Xóa toàn bộ dữ liệu** và thẻ **Thông tin tác giả** (`Dương Đình Kiền`, `MSSV: K235480106109`, `Lớp: K59KTP.K01`).
 
 <img src="images/18-cai-dat-va-tac-gia.jpg" width="600" alt="Màn Cài đặt và thông tin tác giả">
+
+### 4.2. Chạy trên điện thoại Android thật
+
+### Hình 19: Biểu tượng ứng dụng trên màn hình chính điện thoại thật
+Sau khi cài đặt APK lên điện thoại thật, ứng dụng **Kế Hoạch Của Tôi** hiển thị biểu tượng lịch bloc thích ứng nền xanh ngọc kèm huy hiệu thông báo số `1` ngay ngoài màn hình chính.
+
+<img src="images/19-dien-thoai-icon-app.jpg" width="300" alt="Biểu tượng ứng dụng trên màn hình chính điện thoại thật">
+
+### Hình 20: Màn Trang chủ trên điện thoại thật
+Tờ lịch bloc hiển thị sắc nét ngày `30/12/2026` (**Thứ Tư**), đồng hồ trực tiếp `22:42:14 (Giờ VN • UTC+7)`, âm lịch `22/11 Tháng Mười một`, Can Chi `Ngày Mậu Dần, Năm Bính Ngọ`. Phía dưới là nút **Thêm công việc** màu hồng `#BE185D` và danh sách công việc hôm nay (`0/1 đã xong`).
+
+<img src="images/20-dien-thoai-trang-chu.jpg" width="300" alt="Màn Trang chủ trên điện thoại thật">
+
+### Hình 21: Màn Lên lịch (ngày 30/12/2026) trên điện thoại thật
+Lịch tháng 12/2026 bắt đầu từ Thứ Hai, hiển thị ngày âm nhỏ, mùng 1 (`1/11`), ngày rằm (`15`) và các ngày Chủ Nhật tô màu đỏ cùng dấu chấm ở ngày có việc. Khi chọn ngày `30/12/2026`, ứng dụng hiển thị `Ngày 22 tháng Mười một năm Bính Ngọ • Ngày Mậu Dần` và công việc lúc `22:48` kèm nút sửa/xóa.
+
+<img src="images/21-dien-thoai-len-lich-30-12.jpg" width="300" alt="Màn Lên lịch ngày 30/12/2026 trên điện thoại thật">
+
+### Hình 22: Màn Lên lịch (ngày 31/12/2026) trên điện thoại thật
+Chạm sang ngày `31/12/2026` hiển thị đúng kết quả thuật toán Hồ Ngọc Đức: **`Ngày 23 tháng Mười một năm Bính Ngọ • Ngày Kỷ Mão`**, kèm công việc `"Mai đi xem bắn pháo hoa trét năm 2027"` lúc `20:00` (`Cá nhân`, mức ưu tiên `Vừa`).
+
+<img src="images/22-dien-thoai-len-lich-31-12.jpg" width="300" alt="Màn Lên lịch ngày 31/12/2026 trên điện thoại thật">
+
+### Hình 23: Màn Cài đặt — Nhắc nhở & Giao diện trên điện thoại thật
+Hiển thị đầy đủ nhóm cài đặt **Nhắc nhở & Thông báo** (công tắc bật thông báo, trạng thái quyền báo thức chính xác, chọn nhắc trước `5p`/`15p`/`30p`/`Khác`, giờ nhắc sáng `07:00`) và **Giao diện** (5 màu chủ đề đang chọn **Hồng `#BE185D`**, công tắc **Chế độ tối** và **Hiển thị lịch âm**).
+
+<img src="images/23-dien-thoai-cai-dat-nhac-nho.jpg" width="300" alt="Màn Cài đặt phần nhắc nhở và giao diện trên điện thoại thật">
+
+### Hình 24: Màn Cài đặt — Hỗ trợ, Xóa dữ liệu & Tác giả trên điện thoại thật
+Phần dưới màn **Cài đặt** hiển thị mục **Hướng dẫn sử dụng**, nút **Xóa toàn bộ dữ liệu** và thẻ **Thông tin tác giả** (`Dương Đình Kiền`, `MSSV: K235480106109`, `Lớp: K59KTP.K01`).
+
+<img src="images/24-dien-thoai-cai-dat-tac-gia.jpg" width="300" alt="Màn Cài đặt phần dữ liệu và thông tin tác giả trên điện thoại thật">
+
+### Hình 25: Thông báo nhắc việc thực tế trên điện thoại thật
+Lúc `22:45 Thứ 4, 30 Th12`, thông báo nhắc việc đã bật đúng trước giờ hẹn 5 phút trên thanh thông báo điện thoại thật (`Viettel • VN VINAPHONE`): `"Làm xong bài tập củ thầy côp — Bắt đầu lúc 22:50 (còn 5 phút) • Cá nhân"`, hoạt động ổn định nhờ cơ chế dự phòng `setAndAllowWhileIdle` ngay cả khi chưa cấp quyền báo thức chính xác.
+
+<img src="images/25-dien-thoai-thong-bao-that.jpg" width="300" alt="Thông báo nhắc việc thực tế trên điện thoại thật">
+

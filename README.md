@@ -132,7 +132,7 @@ KeHoachCuaToi/
 ├── gradle/
 │   ├── libs.versions.toml                  # Quản lý phiên bản thư viện tập trung
 │   └── wrapper/                            # Gradle Wrapper
-├── images/                                 # Chỉ chứa 18 ảnh chụp màn hình dùng trong nhatky.md
+├── images/                                 # Chỉ chứa 25 ảnh chụp màn hình dùng trong nhatky.md
 │   ├── 01-y-tuong-ban-dau.jpg              # Lên ý tưởng ban đầu & bản phác thảo
 │   ├── 02-thiet-ke-lich-bloc-am-lich.jpg   # Cập nhật thiết kế lịch bloc & lịch âm
 │   ├── 03-de-xuat-4-muc-chuc-nang.jpg      # Đề xuất chi tiết 4 mục chức năng
@@ -150,7 +150,14 @@ KeHoachCuaToi/
 │   ├── 15-android-studio-build-thanh-cong.jpg # Android Studio build APK thành công
 │   ├── 16-trang-chu-thong-bao-mau-hong.jpg # Trang chủ màu hồng & thông báo nổi
 │   ├── 17-thong-ke-mau-hong.jpg            # Thống kê màu hồng (100%)
-│   └── 18-cai-dat-va-tac-gia.jpg           # Cài đặt, màu giao diện & tác giả
+│   ├── 18-cai-dat-va-tac-gia.jpg           # Cài đặt, màu giao diện & tác giả
+│   ├── 19-dien-thoai-icon-app.jpg          # Biểu tượng app trên điện thoại thật
+│   ├── 20-dien-thoai-trang-chu.jpg         # Trang chủ trên điện thoại thật
+│   ├── 21-dien-thoai-len-lich-30-12.jpg    # Lên lịch 30/12/2026 trên điện thoại thật
+│   ├── 22-dien-thoai-len-lich-31-12.jpg    # Lên lịch 31/12/2026 trên điện thoại thật
+│   ├── 23-dien-thoai-cai-dat-nhac-nho.jpg  # Cài đặt nhắc nhở trên điện thoại thật
+│   ├── 24-dien-thoai-cai-dat-tac-gia.jpg   # Cài đặt & tác giả trên điện thoại thật
+│   └── 25-dien-thoai-thong-bao-that.jpg    # Thông báo nhắc việc trên điện thoại thật
 ├── build.gradle.kts                        # Cấu hình Gradle gốc
 ├── settings.gradle.kts                     # Tên dự án & khai báo module :app
 ├── gradle.properties                       # Tham số Gradle
